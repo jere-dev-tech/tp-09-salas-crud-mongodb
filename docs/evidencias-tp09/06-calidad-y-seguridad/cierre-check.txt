@@ -1,0 +1,14 @@
+Ejecución de cierre, 2026-12-14. Código de salida: 0
+
+> tp-09-salas-crud-mongodb@1.0.0 check
+> npm run format:check && npm run lint
+
+
+> tp-09-salas-crud-mongodb@1.0.0 format:check
+> prettier --check "{src,scripts}/**/*.js"
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> tp-09-salas-crud-mongodb@1.0.0 lint
+> eslint "{src,scripts}/**/*.js"

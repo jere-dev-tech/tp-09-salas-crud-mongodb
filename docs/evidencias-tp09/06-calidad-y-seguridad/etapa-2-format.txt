@@ -1,0 +1,23 @@
+Ejecucion observada el 2026-12-03. Exit code: 0
+
+> tp-09-salas-crud-mongodb@1.0.0 format
+> prettier --write "{src,scripts}/**/*.js"
+
+scripts/comprobar-conexion.js 29ms (unchanged)
+scripts/crear-reserva.js 8ms (unchanged)
+scripts/listar-reservas.js 6ms (unchanged)
+src/app.js 7ms (unchanged)
+src/config/base-datos.js 9ms (unchanged)
+src/config/entorno.js 3ms (unchanged)
+src/controladores/api-reservas.js 5ms
+src/controladores/reservas.js 3ms (unchanged)
+src/errores.js 2ms (unchanged)
+src/index.js 5ms (unchanged)
+src/middleware/errores.js 4ms (unchanged)
+src/middleware/reservas.js 9ms
+src/middleware/solicitudes.js 2ms (unchanged)
+src/modelos/opciones-reserva.js 1ms (unchanged)
+src/modelos/reserva.js 3ms (unchanged)
+src/rutas/api-reservas.js 1ms
+src/rutas/reservas.js 1ms (unchanged)
+src/servicios/reservas.js 4ms

@@ -1,0 +1,57 @@
+Ejecucion observada el 2026-12-03. Exit code: 0
+cross-spawn@7.0.6 dev
+node_modules/cross-spawn
+  cross-spawn@"^7.0.6" from eslint@10.14.0 dev
+  node_modules/eslint
+    dev eslint@"^10.14.0" from the root project
+    peer eslint@"^6.0.0 || ^7.0.0 || >=8.0.0" from @eslint-community/eslint-utils@4.10.1
+    node_modules/@eslint-community/eslint-utils
+      @eslint-community/eslint-utils@"^4.8.0" from eslint@10.14.0
+    peerOptional eslint@"^10.0.0" from @eslint/js@10.0.1
+    node_modules/@eslint/js
+      dev @eslint/js@"^10.0.1" from the root project
+
+minimatch@10.2.6 dev
+node_modules/minimatch
+  minimatch@"^10.2.4" from @eslint/config-array@0.23.5 dev
+  node_modules/@eslint/config-array
+    @eslint/config-array@"^0.23.5" from eslint@10.14.0 dev
+    node_modules/eslint
+      dev eslint@"^10.14.0" from the root project
+      peer eslint@"^6.0.0 || ^7.0.0 || >=8.0.0" from @eslint-community/eslint-utils@4.10.1
+      node_modules/@eslint-community/eslint-utils
+        @eslint-community/eslint-utils@"^4.8.0" from eslint@10.14.0
+      peerOptional eslint@"^10.0.0" from @eslint/js@10.0.1
+      node_modules/@eslint/js
+        dev @eslint/js@"^10.0.1" from the root project
+  minimatch@"^10.2.6" from eslint@10.14.0 dev
+  node_modules/eslint
+    dev eslint@"^10.14.0" from the root project
+    peer eslint@"^6.0.0 || ^7.0.0 || >=8.0.0" from @eslint-community/eslint-utils@4.10.1
+    node_modules/@eslint-community/eslint-utils
+      @eslint-community/eslint-utils@"^4.8.0" from eslint@10.14.0
+    peerOptional eslint@"^10.0.0" from @eslint/js@10.0.1
+    node_modules/@eslint/js
+      dev @eslint/js@"^10.0.1" from the root project
+
+@eslint/config-array@0.23.5 dev
+node_modules/@eslint/config-array
+  @eslint/config-array@"^0.23.5" from eslint@10.14.0 dev
+  node_modules/eslint
+    dev eslint@"^10.14.0" from the root project
+    peer eslint@"^6.0.0 || ^7.0.0 || >=8.0.0" from @eslint-community/eslint-utils@4.10.1
+    node_modules/@eslint-community/eslint-utils
+      @eslint-community/eslint-utils@"^4.8.0" from eslint@10.14.0
+    peerOptional eslint@"^10.0.0" from @eslint/js@10.0.1
+    node_modules/@eslint/js
+      dev @eslint/js@"^10.0.1" from the root project
+
+eslint@10.14.0 dev
+node_modules/eslint
+  dev eslint@"^10.14.0" from the root project
+  peer eslint@"^6.0.0 || ^7.0.0 || >=8.0.0" from @eslint-community/eslint-utils@4.10.1
+  node_modules/@eslint-community/eslint-utils
+    @eslint-community/eslint-utils@"^4.8.0" from eslint@10.14.0
+  peerOptional eslint@"^10.0.0" from @eslint/js@10.0.1
+  node_modules/@eslint/js
+    dev @eslint/js@"^10.0.1" from the root project
